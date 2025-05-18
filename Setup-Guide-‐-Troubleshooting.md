@@ -1,6 +1,9 @@
 To perform data preparation:
 * pip install numpy==1.23.0
 
+Dataset may need to prepare again by trigger the following:
+`rm -rf mmdet3d/data/nuscenes/*.pkl`
+`rm -rf mmdet3d/data/nuscenes/nuscenes_gt_database/`
 
 Perform Training for Docker Image:
 * pip install flash-attn==0.2.0
