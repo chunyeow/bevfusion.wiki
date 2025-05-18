@@ -4,6 +4,7 @@ To perform data preparation:
 Dataset may need to prepare again by trigger the following:
 * `rm -rf mmdet3d/data/nuscenes/*.pkl`
 * `rm -rf mmdet3d/data/nuscenes/nuscenes_gt_database/`
+* `rm -rf nuscenes/`
 
 Perform Training for Docker Image:
 * pip install flash-attn==0.2.0
