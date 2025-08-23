@@ -38,3 +38,5 @@ Tr_imu_to_velo: 9.999976000000e-01 7.553071000000e-04 -2.035826000000e-03 -8.086
 3. Tr_velo_to_cam: Transformation matrix from the Velodyne LiDAR coordinate system to the camera coordinate system.
 4. Tr_imu_to_velo: Transformation matrix from the IMU coordinate system to the Velodyne LiDAR coordinate system.
 
+### References:
+[1] https://github.com/pratikac/kitti/blob/master/readme.tracking.txt
