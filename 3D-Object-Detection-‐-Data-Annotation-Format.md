@@ -40,3 +40,4 @@ Tr_imu_to_velo: 9.999976000000e-01 7.553071000000e-04 -2.035826000000e-03 -8.086
 
 ### References:
 [1] https://github.com/pratikac/kitti/blob/master/readme.tracking.txt
+[2] https://github.com/kuangliu/kitti-utils/blob/master/calibration.py
